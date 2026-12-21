@@ -12,4 +12,5 @@ class ScheduleTests(unittest.TestCase):
     def test_active_events(self):
         events = Client().get("/events/").json()["events"]
         self.assertEqual(len(events), 2)
+        self.assertIn("Git Night", events)
         # Add a regression check here.

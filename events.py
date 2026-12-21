@@ -13,7 +13,7 @@ EVENTS = [
 
 
 def schedule(request):
-    items = [event["id"] for event in EVENTS]
+    items = [event["title"] for event in EVENTS]
     return JsonResponse({"events": items})
 
 
