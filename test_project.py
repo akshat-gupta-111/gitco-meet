@@ -14,3 +14,4 @@ class ScheduleTests(unittest.TestCase):
         self.assertEqual(len(events), 2)
         self.assertIn("Git Night", events)
         # Add a regression check here.
+        self.assertEqual(events[0], "Python Lab")
