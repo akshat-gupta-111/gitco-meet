@@ -13,7 +13,7 @@ EVENTS = [
 
 
 def schedule(request):
-    items = [event["id"] for event in EVENTS if not event["cancelled"]]
+    items = [event["title"] for event in EVENTS if not event["cancelled"]]
     return JsonResponse({"events": items})
 
 
